@@ -28,5 +28,7 @@ The application is structured using C++ for backend processing, while the UI is 
 
 ## Links
 [Debug Build](https://drive.google.com/file/d/1Snjuzaqs7fF6v182ximAM-mubg_YhE8Y/view?usp=sharing)
+
 [Balsam Tool](https://doc.qt.io/qt-6.7/qtquick3d-tool-balsam.html)
+
 [QT](https://www.qt.io/)
