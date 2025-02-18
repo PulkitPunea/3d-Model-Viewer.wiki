@@ -2,7 +2,7 @@ Welcome to the 3d-Model-Viewer wiki!
 
 # Model Viewer Application
 
-![ScreenShot](https://imgur.com/wlTGzj3)
+![ScreenShot](https://i.imgur.com/wlTGzj3.png)
 
 The Model Viewer Application is a Qt-based tool designed to facilitate the viewing of 3D models. This application utilizes balsam.exe, a conversion tool provided by Qt, to transform various model formats into a native format that can be easily rendered in Qt applications.
 
